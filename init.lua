@@ -1,3 +1,2 @@
--- require('vars')      
- -- require('opts')      
+ require('config.keymaps')      
  require('config.lazy')      
